@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Compte</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>Compte</h1>
+
+    <!-- ===== Onglets Connexion / Inscription ===== -->
+    <div class="tabs">
+      <button id="tabLogin" class="tab active" type="button">Connexion</button>
+      <button id="tabRegister" class="tab" type="button">Inscription</button>
+    </div>
+
+    <!-- ===== CONNEXION ===== -->
+    <section id="loginBox" class="box">
+      <h2>Connexion</h2>
+      <form id="loginForm">
+        <label>Nom d'utilisateur</label>
+        <input id="loginUser" type="text" required />
+
+        <label>Mot de passe</label>
+        <input id="loginPass" type="password" required />
+
+        <button type="submit">Se connecter</button>
+        <p id="loginMsg" class="msg"></p>
+      </form>
+
+      <p class="hint">
+        <a class="link" href="reset.html">Mot de passe oublié</a><br>
+      </p>
+    </section>
+
+    <!-- ===== INSCRIPTION ===== -->
+    <section id="registerBox" class="box hidden">
+      <h2>Inscription (invitation)</h2>
+      <form id="registerForm">
+        <label>Nom d'utilisateur</label>
+        <input id="regUser" type="text" required />
+
+        <label>Mot de passe</label>
+        <input id="regPass" type="password" required />
+
+        <label>Code invitation</label>
+        <input id="regInvite" type="text" placeholder="inv-XXXXXXXX" required />
+
+        <button type="submit">Créer le compte</button>
+        <p id="registerMsg" class="msg"></p>
+      </form>
+    </section>
+
+    <!-- ===== DASHBOARD (APRES LOGIN) ===== -->
+    <section id="dashBox" class="box hidden">
+      <div class="row">
+        <h2>Bienvenue</h2>
+        <button id="logoutBtn" type="button">Déconnexion</button>
+      </div>
+
+      <p>Connecté en tant que : <strong id="who"></strong></p>
+
+      <!-- ===== BOUTON LOCAL AI ===== -->
+      <!-- CECI EST LE BOUTON QUE TU VOULAIS -->
+      <!-- Quand on clique dessus, on ouvre la page localai.html -->
+      <button
+        type="button"
+        style="margin-top:15px"
+        onclick="location.href='localai.html'">
+        Utiliser LocalAI
+      </button>
+
+      <!-- Lien admin visible si admin -->
+      <p id="adminHint" class="hint hidden">
+        Tu es admin → <a class="link" href="admin.html">ouvrir admin.html</a>
+      </p>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

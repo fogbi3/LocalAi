@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>Admin</h1>
+    <p class="hint">Tu dois être connecté en admin (login: admin / mdp défini dans server.js)</p>
+
+    <section class="box">
+      <h2>Créer des invitations</h2>
+      <label>Nombre (1 à 50)</label>
+      <input id="invCount" type="number" min="1" max="50" value="5" />
+      <button id="createInvBtn" type="button">Générer</button>
+      <p id="createMsg" class="msg"></p>
+      <div id="createdList" class="hint"></div>
+    </section>
+
+    <section class="box">
+      <h2>Créer un token de reset MDP</h2>
+      <label>Username</label>
+      <input id="resetUser" type="text" placeholder="ex: alex" />
+      <button id="createResetBtn" type="button">Créer token reset</button>
+      <p id="resetMsg" class="msg"></p>
+      <p class="hint">Ensuite donne le token à l’utilisateur → il va sur <code>reset.html</code></p>
+    </section>
+
+    <section class="box">
+      <h2>Liste des invitations (200 dernières)</h2>
+      <button id="refreshBtn" type="button">Rafraîchir</button>
+      <pre id="invList" class="hint" style="white-space: pre-wrap; margin-top:10px;"></pre>
+    </section>
+
+    <p class="hint"><a class="link" href="index.html">Retour</a></p>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

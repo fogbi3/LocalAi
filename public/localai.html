@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LocalAI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>LocalAI</h1>
+
+    <section class="box">
+      <label>Ta question</label>
+      <input id="prompt" type="text" placeholder="Ecris ta question..." />
+
+      <button id="askBtn" type="button">Demander</button>
+
+      <p class="hint">Réponse :</p>
+      <pre id="answer" class="hint" style="white-space: pre-wrap;"></pre>
+
+      <p id="msg" class="msg"></p>
+    </section>
+
+    <p class="hint"><a class="link" href="index.html">Retour</a></p>
+  </main>
+
+  <script src="localai.js"></script>
+</body>
+</html>
